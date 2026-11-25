@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+dist
+apps/registry/public/r
+*.log
+.env*
+release
+delibera-ui.tgz

@@ -1,0 +1,1693 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "delibera",
+  "homepage": "https://ui.ton-domaine.com",
+  "items": [
+    {
+      "name": "theme",
+      "type": "registry:theme",
+      "title": "Thème Délibéra",
+      "description": "Couleurs (clair/sombre), ombres, espacements et arrondis du design system Délibéra.",
+      "cssVars": {
+        "theme": {
+          "color-brand-blue": "var(--brand-blue)",
+          "color-brand-blue-light": "var(--brand-blue-light)",
+          "color-brand-blue-press": "var(--brand-blue-press)",
+          "color-brand-blue-deep": "var(--brand-blue-deep)",
+          "color-brand-blue-info": "var(--brand-blue-info)",
+          "color-brand-blue-soft": "var(--brand-blue-soft)",
+          "color-brand-blue-tint": "var(--brand-blue-tint)",
+          "color-background": "var(--background)",
+          "color-foreground": "var(--foreground)",
+          "color-bg-app": "var(--bg-app)",
+          "color-bg-surface": "var(--bg-surface)",
+          "color-bg-inset": "var(--bg-inset)",
+          "color-bg-inset-2": "var(--bg-inset-2)",
+          "color-bg-inset-3": "var(--bg-inset-3)",
+          "color-bg-marketing": "var(--bg-marketing)",
+          "color-bg-marketing-2": "var(--bg-marketing-2)",
+          "color-fg-primary": "var(--fg-primary)",
+          "color-fg-ink": "var(--fg-ink)",
+          "color-fg-secondary": "var(--fg-secondary)",
+          "color-fg-tertiary": "var(--fg-tertiary)",
+          "color-fg-quaternary": "var(--fg-quaternary)",
+          "color-fg-inverse": "var(--fg-inverse)",
+          "color-fg-on-marketing": "var(--fg-on-marketing)",
+          "color-fg-on-marketing-muted": "var(--fg-on-marketing-muted)",
+          "color-primary": "var(--primary)",
+          "color-primary-foreground": "var(--primary-foreground)",
+          "color-secondary": "var(--secondary)",
+          "color-secondary-foreground": "var(--secondary-foreground)",
+          "color-muted": "var(--muted)",
+          "color-muted-foreground": "var(--muted-foreground)",
+          "color-accent": "var(--accent)",
+          "color-accent-foreground": "var(--accent-foreground)",
+          "color-card": "var(--card)",
+          "color-card-foreground": "var(--card-foreground)",
+          "color-popover": "var(--popover)",
+          "color-popover-foreground": "var(--popover-foreground)",
+          "color-border": "var(--border)",
+          "color-border-subtle": "var(--border-subtle)",
+          "color-border-divider": "var(--border-divider)",
+          "color-border-strong": "var(--border-strong)",
+          "color-input": "var(--input)",
+          "color-ring": "var(--ring)",
+          "color-destructive": "var(--destructive)",
+          "color-status-success": "var(--status-success)",
+          "color-status-success-soft": "var(--status-success-soft)",
+          "color-status-warning": "var(--status-warning)",
+          "color-status-warning-soft": "var(--status-warning-soft)",
+          "color-status-danger": "var(--status-danger)",
+          "color-status-danger-soft": "var(--status-danger-soft)",
+          "color-status-info": "var(--status-info)",
+          "color-status-info-soft": "var(--status-info-soft)",
+          "color-badge-neutral": "var(--badge-neutral)",
+          "color-badge-blue": "var(--badge-blue)",
+          "color-badge-green": "var(--badge-green)",
+          "color-badge-red": "var(--badge-red)",
+          "color-badge-orange": "var(--badge-orange)",
+          "color-badge-violet": "var(--badge-violet)",
+          "color-sidebar": "var(--sidebar)",
+          "color-sidebar-foreground": "var(--sidebar-foreground)",
+          "color-sidebar-primary": "var(--sidebar-primary)",
+          "color-sidebar-primary-foreground": "var(--sidebar-primary-foreground)",
+          "color-sidebar-accent": "var(--sidebar-accent)",
+          "color-sidebar-accent-foreground": "var(--sidebar-accent-foreground)",
+          "color-sidebar-border": "var(--sidebar-border)",
+          "color-chart-1": "var(--chart-1)",
+          "color-chart-2": "var(--chart-2)",
+          "color-chart-3": "var(--chart-3)",
+          "color-chart-4": "var(--chart-4)",
+          "color-chart-5": "var(--chart-5)",
+          "font-sans": "Inter, \"Segoe UI\", ui-sans-serif, system-ui, -apple-system, \"Helvetica Neue\", sans-serif",
+          "tracking-display": "-0.02em",
+          "tracking-tight": "-0.01em"
+        },
+        "light": {
+          "brand-blue": "#2b5df3",
+          "brand-blue-light": "#597eff",
+          "brand-blue-press": "#1745e8",
+          "brand-blue-deep": "#2f54d8",
+          "brand-blue-info": "#0082fb",
+          "brand-blue-soft": "#f2f4ff",
+          "brand-blue-tint": "#2b5df30f",
+          "background": "#ffffff",
+          "foreground": "#0a0a0a",
+          "bg-app": "#fafafa",
+          "bg-surface": "#ffffff",
+          "bg-inset": "#f4f4f4",
+          "bg-inset-2": "#f5f5f5",
+          "bg-inset-3": "#f4f4f5",
+          "bg-marketing": "#282828",
+          "bg-marketing-2": "#444444",
+          "fg-primary": "#111115",
+          "fg-ink": "#27272a",
+          "fg-secondary": "#4e4e55",
+          "fg-tertiary": "#6f6f77",
+          "fg-quaternary": "#a1a1a9",
+          "fg-inverse": "#ffffff",
+          "fg-on-marketing": "#ffffff",
+          "fg-on-marketing-muted": "#ffffffb0",
+          "primary": "#171717",
+          "primary-foreground": "#fafafa",
+          "secondary": "#f5f5f5",
+          "secondary-foreground": "#171717",
+          "muted": "#f5f5f5",
+          "muted-foreground": "#737373",
+          "accent": "#f5f5f5",
+          "accent-foreground": "#171717",
+          "card": "#ffffff",
+          "card-foreground": "#0a0a0a",
+          "popover": "#ffffff",
+          "popover-foreground": "#0a0a0a",
+          "border": "#e5e5e5",
+          "border-subtle": "#27272a1a",
+          "border-divider": "#27272a1a",
+          "border-strong": "#00000012",
+          "input": "#e5e5e5",
+          "ring": "#a1a1a1",
+          "destructive": "#e40014",
+          "status-success": "#16a34a",
+          "status-success-soft": "#dcfce7",
+          "status-warning": "#ff7900",
+          "status-warning-soft": "#fff4e5",
+          "status-danger": "#dc2626",
+          "status-danger-soft": "#fee2e2",
+          "status-info": "#0082fb",
+          "status-info-soft": "#e5f4ff",
+          "badge-neutral": "#4e4e55",
+          "badge-blue": "#2147dd",
+          "badge-green": "#33803f",
+          "badge-red": "#b11e1b",
+          "badge-orange": "#a73b0c",
+          "badge-violet": "#6717de",
+          "sidebar": "#fafafa",
+          "sidebar-foreground": "#0a0a0a",
+          "sidebar-primary": "#171717",
+          "sidebar-primary-foreground": "#fafafa",
+          "sidebar-accent": "#f5f5f5",
+          "sidebar-accent-foreground": "#171717",
+          "sidebar-border": "#e5e5e5",
+          "chart-1": "#d4d4d4",
+          "chart-2": "#737373",
+          "chart-3": "#525252",
+          "chart-4": "#404040",
+          "chart-5": "#262626",
+          "shadow-card": "0 0 0 1px #27272a1a, 0 12px 12px 0 #0000000a, 0 6px 6px 0 #0000000a, 0 3px 3px 0 #0000000a, 0 1px 1px -0.5px #0000000a",
+          "shadow-pop": "0 12px 24px -8px #0000002e, 0 2px 6px #0000000f",
+          "shadow-row": "0 4px 4px 0 #0000000a",
+          "shadow-button": "0px 1px 2px 0px #0000000d, inset 0 -1px 0 0 #00000014",
+          "shadow-focus": "0px 1px 2px 0px #0000000d, 0px 0px 0px 1px #ffffff, 0px 0px 0px 3px #65a0fd66",
+          "space-1": "4px",
+          "space-2": "8px",
+          "space-3": "10px",
+          "space-4": "12px",
+          "space-5": "16px",
+          "space-6": "20px",
+          "space-7": "24px",
+          "space-8": "32px",
+          "space-9": "36px",
+          "space-10": "40px",
+          "radius-control": "5px",
+          "radius-input": "6px",
+          "radius-button": "10px",
+          "radius-row": "10px",
+          "radius": "0.625rem",
+          "radius-card": "16px",
+          "radius-card-lg": "24px",
+          "radius-pill": "28px",
+          "radius-round": "9999px"
+        },
+        "dark": {
+          "brand-blue-deep": "#9db4ff",
+          "brand-blue-soft": "#406bce2e",
+          "brand-blue-tint": "#406bce1f",
+          "background": "#0a0a0a",
+          "foreground": "#fafafa",
+          "bg-app": "#0a0a0a",
+          "bg-surface": "#171717",
+          "bg-inset": "#1e1e1e",
+          "bg-inset-2": "#222222",
+          "bg-inset-3": "#262626",
+          "fg-primary": "#fafafa",
+          "fg-ink": "#e4e4e4",
+          "fg-secondary": "#cecece",
+          "fg-tertiary": "#a1a1a1",
+          "fg-quaternary": "#868686",
+          "primary": "#e5e5e5",
+          "primary-foreground": "#171717",
+          "secondary": "#262626",
+          "secondary-foreground": "#fafafa",
+          "muted": "#262626",
+          "muted-foreground": "#a1a1a1",
+          "accent": "#262626",
+          "accent-foreground": "#fafafa",
+          "card": "#171717",
+          "card-foreground": "#fafafa",
+          "popover": "#171717",
+          "popover-foreground": "#fafafa",
+          "border": "#ffffff1a",
+          "border-subtle": "#ffffff1f",
+          "border-divider": "#ffffff1f",
+          "border-strong": "#ffffff2e",
+          "input": "#ffffff26",
+          "ring": "#737373",
+          "destructive": "#ff6568",
+          "status-success-soft": "#5499572e",
+          "status-warning-soft": "#de8f5729",
+          "status-danger-soft": "#cd605a2e",
+          "status-info-soft": "#558ac02e",
+          "badge-neutral": "#fafafa",
+          "badge-blue": "#9db4ff",
+          "badge-green": "#7ddea0",
+          "badge-red": "#ff9d9b",
+          "badge-orange": "#ffb089",
+          "badge-violet": "#c4b5fd",
+          "sidebar": "#171717",
+          "sidebar-foreground": "#fafafa",
+          "sidebar-primary": "#1447e6",
+          "sidebar-primary-foreground": "#fafafa",
+          "sidebar-accent": "#262626",
+          "sidebar-accent-foreground": "#fafafa",
+          "sidebar-border": "#ffffff1a",
+          "shadow-card": "0 0 0 1px #ffffff1a",
+          "shadow-pop": "0 12px 24px -8px #00000080, 0 2px 6px #0000004d",
+          "shadow-row": "0 4px 4px 0 #00000033"
+        }
+      }
+    },
+    {
+      "name": "utils",
+      "type": "registry:lib",
+      "title": "cn()",
+      "description": "Fusion de classes Tailwind (clsx + tailwind-merge).",
+      "dependencies": [
+        "clsx@^2.1.1",
+        "tailwind-merge@^3.3.1"
+      ],
+      "files": [
+        {
+          "path": "lib/utils.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "with-ref",
+      "type": "registry:lib",
+      "title": "withRef()",
+      "description": "Compatibilité React 18 : transmet la ref aux composants écrits « ref en prop ».",
+      "files": [
+        {
+          "path": "lib/with-ref.ts",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
+      "name": "accordion",
+      "type": "registry:ui",
+      "title": "Accordion",
+      "description": "Sections repliables (détail des UE par semestre, FAQ des règles).",
+      "dependencies": [
+        "lucide-react@^0.544.0",
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/accordion.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "alert-dialog",
+      "type": "registry:ui",
+      "title": "Alert Dialog",
+      "description": "Confirmation d'une action irréversible (publier un PV, supprimer une session…).",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/button",
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/alert-dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "alert",
+      "type": "registry:ui",
+      "title": "Alert",
+      "description": "Message contextuel : info, succès, avertissement, erreur.",
+      "dependencies": [
+        "class-variance-authority@^0.7.1",
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/alert.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "app-shell",
+      "type": "registry:ui",
+      "title": "App Shell",
+      "description": "Coquille d'application (charte : barre supérieure, fil d'Ariane, filtres en tête, tableau central). <AppShell topbar={<Topbar … />} sidebar={<Sidebar … />}> contenu </AppShell>",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/app-shell.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "aspect-ratio",
+      "type": "registry:ui",
+      "title": "Aspect Ratio",
+      "description": "Conteneur à proportions fixes (photo d'identité 3:4, aperçu de PV A4).",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/aspect-ratio.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "avatar",
+      "type": "registry:ui",
+      "title": "Avatar",
+      "description": "Photo ou initiales d'un utilisateur.",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/avatar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "badge",
+      "type": "registry:ui",
+      "title": "Badge",
+      "description": "Badges de statut et DecisionBadge : les 6 états de décision du cahier (pastille arrondie, majuscules).",
+      "dependencies": [
+        "class-variance-authority@^0.7.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/badge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "bento-grid",
+      "type": "registry:ui",
+      "title": "Bento Grid",
+      "description": "Grille de tuiles de tailles variées (page d'accueil, tableau de bord de synthèse).",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/bento-grid.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "brand-logo",
+      "type": "registry:ui",
+      "title": "Brand Logo",
+      "description": "Logo de l'application : pictogramme + nom. Le nom est un texte (à remplacer par le logo définitif).",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/brand-logo.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "breadcrumb",
+      "type": "registry:ui",
+      "title": "Breadcrumb",
+      "description": "Fil d'Ariane (charte : école › année › délibération, en tête de chaque écran).",
+      "dependencies": [
+        "lucide-react@^0.544.0",
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/breadcrumb.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "button",
+      "type": "registry:ui",
+      "title": "Button",
+      "description": "Boutons : principal (dégradé bleu), secondaire, ghost, soft, dashed, destructive, success… hauteur 36 px, coins 6 px.",
+      "dependencies": [
+        "class-variance-authority@^0.7.1",
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "calendar",
+      "type": "registry:ui",
+      "title": "Calendar",
+      "description": "Calendrier (react-day-picker), en français, semaine commençant le lundi.",
+      "dependencies": [
+        "lucide-react@^0.544.0",
+        "react-day-picker@^9.14.0"
+      ],
+      "registryDependencies": [
+        "@delibera/button"
+      ],
+      "files": [
+        {
+          "path": "components/ui/calendar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "card",
+      "type": "registry:ui",
+      "title": "Card",
+      "description": "Carte avec en-tête, contenu, pied et action.",
+      "dependencies": [
+        "class-variance-authority@^0.7.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "carousel",
+      "type": "registry:ui",
+      "title": "Carousel",
+      "description": "Carrousel (embla) : indicateurs par école, aperçus de PV.",
+      "dependencies": [
+        "embla-carousel-react@^8.6.0",
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/button",
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/carousel.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "chart",
+      "type": "registry:ui",
+      "title": "Chart",
+      "description": "Graphiques (recharts) : statistiques par niveau, formation et année. `config` associe chaque série à un libellé et une couleur (variable CSS --color-<clé>).",
+      "dependencies": [
+        "recharts@^3.10.1"
+      ],
+      "files": [
+        {
+          "path": "components/ui/chart.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "checkbox-tree",
+      "type": "registry:ui",
+      "title": "Checkbox Tree",
+      "description": "Arbre de cases à cocher (filières > niveaux > UE) : cocher un parent coche ses enfants ; état partiel = indéterminé.",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/checkbox"
+      ],
+      "files": [
+        {
+          "path": "components/ui/checkbox-tree.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "checkbox",
+      "type": "registry:ui",
+      "title": "Checkbox",
+      "description": "Case à cocher 18 px, cochage en bleu (charte), avec état indéterminé.",
+      "dependencies": [
+        "lucide-react@^0.544.0",
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/checkbox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "chip",
+      "type": "registry:ui",
+      "title": "Chip",
+      "description": "Puce : filtre actif, valeur sélectionnée, étiquette retirable.",
+      "dependencies": [
+        "class-variance-authority@^0.7.1",
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/chip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "collapsible",
+      "type": "registry:ui",
+      "title": "Collapsible",
+      "description": "Zone dépliable simple (« … et 2 autres UE »).",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/collapsible.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "combobox",
+      "type": "registry:ui",
+      "title": "Combobox",
+      "description": "Liste déroulante avec recherche intégrée. Charte : à utiliser dès 10 options (écoles, cycles, niveaux, UE, étudiants).",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/command",
+        "@delibera/popover"
+      ],
+      "files": [
+        {
+          "path": "components/ui/combobox.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "command",
+      "type": "registry:ui",
+      "title": "Command",
+      "description": "Liste filtrable au clavier (base de Combobox, MultiSelect et de la palette ⌘K).",
+      "dependencies": [
+        "cmdk@^1.1.1",
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/dialog",
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/command.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "confirm-button",
+      "type": "registry:ui",
+      "title": "Confirm Button",
+      "description": "Bouton d'action sensible toujours suivi d'une boîte de confirmation (charte : clôture, réouverture, publication).",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/alert-dialog",
+        "@delibera/button",
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/confirm-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "copy-button",
+      "type": "registry:ui",
+      "title": "Copy Button",
+      "description": "Copie une valeur dans le presse-papiers (matricule, lien du PV) et confirme pendant 2 s.",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/button",
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/copy-button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "country-select",
+      "type": "registry:ui",
+      "title": "Country Select",
+      "description": "Choix d'un pays avec recherche (nationalité d'un étudiant). Valeur = code ISO (« CM »).",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/combobox"
+      ],
+      "files": [
+        {
+          "path": "components/ui/country-select.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "credit-gauge",
+      "type": "registry:ui",
+      "title": "Credit Gauge",
+      "description": "Position des crédits par rapport aux seuils (maquette 2) : barre de crédits acquis sur le total, repères « seuil limite » (seuil − marge) et « seuil ».",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/credit-gauge.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "cropper",
+      "type": "registry:ui",
+      "title": "Cropper",
+      "description": "Recadrage d'image (photo de profil, photo d'identité). Renvoie la zone recadrée en pixels.",
+      "dependencies": [
+        "lucide-react@^0.544.0",
+        "react-easy-crop@^6.2.4"
+      ],
+      "registryDependencies": [
+        "@delibera/slider"
+      ],
+      "files": [
+        {
+          "path": "components/ui/cropper.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "data-grid",
+      "type": "registry:ui",
+      "title": "Data Grid",
+      "description": "Tableau de données de la charte : lignes alternées, en-têtes fixes, tri et filtre par colonne, pagination par 50.",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/checkbox",
+        "@delibera/empty-state",
+        "@delibera/input",
+        "@delibera/pagination",
+        "@delibera/popover",
+        "@delibera/table"
+      ],
+      "files": [
+        {
+          "path": "components/ui/data-grid.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "date-field",
+      "type": "registry:ui",
+      "title": "Date Field",
+      "description": "Saisie clavier d'une date au format jj/mm/aaaa (les barres s'ajoutent toutes seules).",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/input",
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/date-field.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "date-picker",
+      "type": "registry:ui",
+      "title": "Date Picker",
+      "description": "Sélecteur de date (date de délibération, date limite de saisie).",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/calendar",
+        "@delibera/popover"
+      ],
+      "files": [
+        {
+          "path": "components/ui/date-picker.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "decision-radio-group",
+      "type": "registry:ui",
+      "title": "Decision Radio Group",
+      "description": "Choix d'un état de décision par le jury (charte : boutons radio, choix unique).",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/badge",
+        "@delibera/label",
+        "@delibera/radio-group"
+      ],
+      "files": [
+        {
+          "path": "components/ui/decision-radio-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dialog",
+      "type": "registry:ui",
+      "title": "Dialog",
+      "description": "Fenêtre modale pour une tâche courte.",
+      "dependencies": [
+        "lucide-react@^0.544.0",
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/dialog.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "drawer",
+      "type": "registry:ui",
+      "title": "Drawer",
+      "description": "Tiroir glissant depuis le bas (mobile) : actions rapides, détail d'une note.",
+      "dependencies": [
+        "vaul@^1.1.2"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/drawer.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "dropdown-menu",
+      "type": "registry:ui",
+      "title": "Dropdown Menu",
+      "description": "Menu d'actions sur un élément.",
+      "dependencies": [
+        "lucide-react@^0.544.0",
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/dropdown-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "empty-state",
+      "type": "registry:ui",
+      "title": "Empty State",
+      "description": "État vide : aucune note saisie, aucun résultat de recherche…",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/empty-state.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "field",
+      "type": "registry:ui",
+      "title": "Field",
+      "description": "Regroupe un libellé, un contrôle, une aide et un message d'erreur.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/label",
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/field.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "file-field",
+      "type": "registry:ui",
+      "title": "File Field",
+      "description": "Zone de dépôt de fichiers (import des notes Excel). Glisser-déposer ou clic ; contrôle d'extension et de taille.",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "files": [
+        {
+          "path": "components/ui/file-field.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "filter",
+      "type": "registry:ui",
+      "title": "Filter",
+      "description": "Barre de filtres en tête de page (charte : « filtres en tête ») : listes, recherche, puces des filtres actifs.",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/chip",
+        "@delibera/input",
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/filter.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "form",
+      "type": "registry:ui",
+      "title": "Form",
+      "description": "Formulaires validés (react-hook-form + zod) : messages d'erreur sous le champ, libellés liés. const form = useForm({ resolver: zodResolver(schema) }) puis <Form {...form}> … </Form>",
+      "dependencies": [
+        "radix-ui@^1.8.1",
+        "react-hook-form@^7.91.0"
+      ],
+      "registryDependencies": [
+        "@delibera/label",
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/form.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "hover-card",
+      "type": "registry:ui",
+      "title": "Hover Card",
+      "description": "Aperçu au survol (fiche résumée d'un étudiant sur son matricule).",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/hover-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input-field",
+      "type": "registry:ui",
+      "title": "Input Field",
+      "description": "Input prêt à l'emploi avec libellé, aide et erreur (raccourci de Field + Input).",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/field",
+        "@delibera/input",
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/input-field.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input-otp",
+      "type": "registry:ui",
+      "title": "Input Otp",
+      "description": "Code à usage unique (double authentification du président de jury, confirmation de clôture).",
+      "dependencies": [
+        "input-otp@^1.5.0",
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/input-otp.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "input",
+      "type": "registry:ui",
+      "title": "Input",
+      "description": "Champ de saisie : contour gris 1 px, bleu au focus, erreur rouge (charte) ; éléments avant/après (« / 20 »).",
+      "dependencies": [
+        "class-variance-authority@^0.7.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/input.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "item",
+      "type": "registry:ui",
+      "title": "Item",
+      "description": "Ligne de contenu générique : média + titre/description + actions (EC non validé, document, réglage).",
+      "dependencies": [
+        "class-variance-authority@^0.7.1",
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/item.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "label",
+      "type": "registry:ui",
+      "title": "Label",
+      "description": "Libellé de champ.",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/label.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "linear-background",
+      "type": "registry:ui",
+      "title": "Linear Background",
+      "description": "Fond décoratif (page de connexion) : dégradé du bleu de marque et grille fine. Toujours sous le contenu.",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/ui/linear-background.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "list-item",
+      "type": "registry:ui",
+      "title": "List Item",
+      "description": "Liste compacte clé / valeur, séparée par des filets (situation académique, EC non validés).",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/list-item.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "marquee",
+      "type": "registry:ui",
+      "title": "Marquee",
+      "description": "Défilement continu (bandeau d'annonces). Se met en pause au survol et respecte « réduire les animations ».",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/ui/marquee.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "multiselect",
+      "type": "registry:ui",
+      "title": "Multiselect",
+      "description": "Sélection multiple avec recherche ; les choix s'affichent en puces (ex. UE exigées au rattrapage).",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/command",
+        "@delibera/popover"
+      ],
+      "files": [
+        {
+          "path": "components/ui/multiselect.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "native-select",
+      "type": "registry:ui",
+      "title": "Native Select",
+      "description": "Liste déroulante native (<select>) : légère, idéale sur mobile et dans les formulaires simples.",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/native-select.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "nav-user",
+      "type": "registry:ui",
+      "title": "Nav User",
+      "description": "Utilisateur connecté + menu (profil, thème, déconnexion) ; dans la barre latérale ou la barre supérieure.",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/avatar",
+        "@delibera/dropdown-menu"
+      ],
+      "files": [
+        {
+          "path": "components/ui/nav-user.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "navigation-menu",
+      "type": "registry:ui",
+      "title": "Navigation Menu",
+      "description": "Menu de navigation horizontal (barre supérieure) avec sous-menus.",
+      "dependencies": [
+        "lucide-react@^0.544.0",
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/navigation-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "page-header",
+      "type": "registry:ui",
+      "title": "Page Header",
+      "description": "En-tête de page : fil d'Ariane, titre (20 px, charte), description et actions.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/page-header.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "pagination",
+      "type": "registry:ui",
+      "title": "Pagination",
+      "description": "Pagination de liste (charte : 50 lignes par page).",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/button",
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/pagination.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "popover",
+      "type": "registry:ui",
+      "title": "Popover",
+      "description": "Panneau flottant ancré à un bouton.",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/popover.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "progress",
+      "type": "registry:ui",
+      "title": "Progress",
+      "description": "Barre de progression (saisie des notes).",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/progress.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "radio-group",
+      "type": "registry:ui",
+      "title": "Radio Group",
+      "description": "Boutons radio 18 px (charte) : choix unique parmi quelques options.",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/radio-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "resizable",
+      "type": "registry:ui",
+      "title": "Resizable",
+      "description": "Panneaux redimensionnables (liste des étudiants | dossier).",
+      "dependencies": [
+        "lucide-react@^0.544.0",
+        "react-resizable-panels@^3.0.6"
+      ],
+      "files": [
+        {
+          "path": "components/ui/resizable.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "scroll-area",
+      "type": "registry:ui",
+      "title": "Scroll Area",
+      "description": "Zone défilante avec barres fines et discrètes (listes longues dans un panneau).",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/scroll-area.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "search-highlight",
+      "type": "registry:ui",
+      "title": "Search Highlight",
+      "description": "Surligne les occurrences de la recherche dans un texte, sans tenir compte des accents ni de la casse.",
+      "dependencies": [],
+      "files": [
+        {
+          "path": "components/ui/search-highlight.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "select-field",
+      "type": "registry:ui",
+      "title": "Select Field",
+      "description": "Select avec libellé, aide et erreur, à partir d'une liste d'options. Au-delà de 10 options, préférer Combobox (charte).",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/field",
+        "@delibera/select",
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/select-field.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "select-menu",
+      "type": "registry:ui",
+      "title": "Select Menu",
+      "description": "Choix rapide sous forme de bouton + menu (filtres de barre d'outils : « État : tous ▾ »).",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/button",
+        "@delibera/dropdown-menu"
+      ],
+      "files": [
+        {
+          "path": "components/ui/select-menu.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "select",
+      "type": "registry:ui",
+      "title": "Select",
+      "description": "Liste déroulante. Au-delà de 10 options, utiliser Combobox (charte).",
+      "dependencies": [
+        "lucide-react@^0.544.0",
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/select.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "separator",
+      "type": "registry:ui",
+      "title": "Separator",
+      "description": "Filet horizontal ou vertical.",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/separator.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "settings-panel",
+      "type": "registry:ui",
+      "title": "Settings Panel",
+      "description": "Panneau de réglages : sections titrées, une ligne par réglage (libellé + description à gauche, contrôle à droite).",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/settings-panel.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sheet",
+      "type": "registry:ui",
+      "title": "Sheet",
+      "description": "Panneau latéral (dossier étudiant à côté du tableau, filtres avancés).",
+      "dependencies": [
+        "lucide-react@^0.544.0",
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/sheet.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "sidebar",
+      "type": "registry:ui",
+      "title": "Sidebar",
+      "description": "Barre latérale d'application (236px). Composition simple : Sidebar > SidebarHeader / SidebarContent > SidebarGroup > SidebarMenu > SidebarMenuItem > SidebarMenuButton.",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/sidebar.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "skeleton",
+      "type": "registry:ui",
+      "title": "Skeleton",
+      "description": "Placeholder de chargement.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/skeleton.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "slider",
+      "type": "registry:ui",
+      "title": "Slider",
+      "description": "Curseur de valeur (un ou deux pouces) : seuil de crédits, plage de moyennes.",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/slider.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "stat-card",
+      "type": "registry:ui",
+      "title": "Stat Card",
+      "description": "Indicateur chiffré avec liseré de couleur à gauche (maquette 1 : « 112 ADMIS », « 9 À DÉLIBÉRER »).",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/stat-card.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "stepper",
+      "type": "registry:ui",
+      "title": "Stepper",
+      "description": "Étapes d'un processus (ex. Saisie → Vérification → Délibération → Publication).",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/stepper.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "switch",
+      "type": "registry:ui",
+      "title": "Switch",
+      "description": "Interrupteur on/off.",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/switch.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "table",
+      "type": "registry:ui",
+      "title": "Table",
+      "description": "Tableau de données (relevés de notes, PV). Conteneur avec défilement horizontal.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/table.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tabs",
+      "type": "registry:ui",
+      "title": "Tabs",
+      "description": "Onglets segmentés (pilule grise) ou soulignés (bleu).",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/tabs.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "textarea",
+      "type": "registry:ui",
+      "title": "Textarea",
+      "description": "Zone de texte multiligne (motif de décision, observations).",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/textarea.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "timeline",
+      "type": "registry:ui",
+      "title": "Timeline",
+      "description": "Chronologie verticale : journal d'audit, historique des notes et décisions.",
+      "dependencies": [],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/timeline.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toast",
+      "type": "registry:ui",
+      "title": "Toast",
+      "description": "Notifications éphémères (sonner) : placer <Toaster /> une fois, puis toast.success(\"Notes enregistrées\").",
+      "dependencies": [
+        "lucide-react@^0.544.0",
+        "sonner@^2.0.8"
+      ],
+      "files": [
+        {
+          "path": "components/ui/toast.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toggle-group",
+      "type": "registry:ui",
+      "title": "Toggle Group",
+      "description": "Groupe de bascules : choix unique (type=\"single\") ou multiple (type=\"multiple\").",
+      "dependencies": [
+        "class-variance-authority@^0.7.1",
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/toggle",
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/toggle-group.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "toggle",
+      "type": "registry:ui",
+      "title": "Toggle",
+      "description": "Bouton bascule (on/off) : afficher les EC non validés, mode compact…",
+      "dependencies": [
+        "class-variance-authority@^0.7.1",
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/toggle.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tooltip",
+      "type": "registry:ui",
+      "title": "Tooltip",
+      "description": "Info-bulle au survol.",
+      "dependencies": [
+        "radix-ui@^1.8.1"
+      ],
+      "registryDependencies": [
+        "@delibera/with-ref"
+      ],
+      "files": [
+        {
+          "path": "components/ui/tooltip.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    },
+    {
+      "name": "tree",
+      "type": "registry:ui",
+      "title": "Tree",
+      "description": "Arborescence (référentiel : École › Cycle › Filière › Niveau › UE).",
+      "dependencies": [
+        "lucide-react@^0.544.0"
+      ],
+      "files": [
+        {
+          "path": "components/ui/tree.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}

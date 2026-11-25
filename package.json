@@ -1,0 +1,13 @@
+{
+  "name": "delibera-ui-monorepo",
+  "private": true,
+  "packageManager": "pnpm@10.18.0",
+  "scripts": {
+    "theme": "node scripts/build-theme.mjs",
+    "registry:build": "node scripts/sync-registry.mjs && pnpm theme && pnpm --filter registry registry:build",
+    "dev": "pnpm --filter registry dev",
+    "build": "pnpm registry:build && pnpm --filter registry build",
+    "start": "pnpm --filter registry start",
+    "release": "node scripts/package-release.mjs"
+  }
+}

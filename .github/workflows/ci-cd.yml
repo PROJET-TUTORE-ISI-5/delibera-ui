@@ -1,0 +1,126 @@
+# CI/CD du design system Délibéra UI (l'infrastructure Terraform est dans le dossier voisin ../infra)
+#  - à chaque push et pull request : installation, build (registry + site), test de démarrage
+#  - à chaque push sur main : déploiement sur l'EC2 (archive envoyée en SSH, retour arrière automatique si la version ne répond pas)
+#
+# À renseigner dans GitHub (Settings > Secrets and variables > Actions) :
+#   variable EC2_HOST    IP publique de l'instance (sortie Terraform public_ip), onglet « Variables »
+#   secret   EC2_SSH_KEY clé privée SSH dont la clé publique a été passée à Terraform (ssh_public_key)
+name: CI/CD
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-cd-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    name: Build et tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4 # version lue dans package.json (packageManager)
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Installer les dépendances
+        run: pnpm install --frozen-lockfile
+
+      - name: Vérifier la CLI
+        run: node --check packages/cli/index.js
+
+      - name: Build (registry /r/*.json + site, avec contrôle des types)
+        run: pnpm build
+        env:
+          NEXT_TELEMETRY_DISABLED: 1
+
+      - name: Assembler la version
+        run: pnpm release
+
+      - name: Test de démarrage
+        run: |
+          cd release/apps/registry
+          PORT=3001 HOSTNAME=127.0.0.1 node server.js > /tmp/server.log 2>&1 &
+          for i in $(seq 1 30); do
+            curl -fs -o /dev/null http://127.0.0.1:3001/r/registry.json && break
+            sleep 1
+          done
+          curl -fs http://127.0.0.1:3001/r/registry.json | node -e 'const r = JSON.parse(require("fs").readFileSync(0, "utf8")); console.log(`registry : ${r.items.length} éléments`); if (r.items.length < 80) process.exit(1)'
+          curl -fs -o /dev/null http://127.0.0.1:3001/r/button.json
+          curl -fs http://127.0.0.1:3001/ | grep -q "Délibéra"
+        # en cas d'échec : cat /tmp/server.log
+
+      - name: Journal du serveur
+        if: failure()
+        run: cat /tmp/server.log || true
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: delibera-ui
+          path: delibera-ui.tgz
+          retention-days: 7
+
+  deploy:
+    name: Déploiement sur EC2
+    needs: build
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: production
+      url: http://${{ vars.EC2_HOST }}
+    concurrency:
+      group: deploy-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: deploy
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: delibera-ui
+
+      - name: Préparer SSH
+        env:
+          EC2_HOST: ${{ vars.EC2_HOST }}
+          EC2_SSH_KEY: ${{ secrets.EC2_SSH_KEY }}
+        run: |
+          test -n "$EC2_HOST" || { echo "::error::variable EC2_HOST manquante"; exit 1; }
+          test -n "$EC2_SSH_KEY" || { echo "::error::secret EC2_SSH_KEY manquant"; exit 1; }
+          install -m 700 -d ~/.ssh
+          printf '%s\n' "$EC2_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keyscan -T 15 -H "$EC2_HOST" >> ~/.ssh/known_hosts
+
+      - name: Envoyer et activer la version
+        env:
+          EC2_HOST: ${{ vars.EC2_HOST }}
+        run: |
+          SSH="ssh -i $HOME/.ssh/deploy_key -o BatchMode=yes"
+          scp -i ~/.ssh/deploy_key -o BatchMode=yes delibera-ui.tgz deploy/remote-deploy.sh "ubuntu@$EC2_HOST:/tmp/"
+          $SSH "ubuntu@$EC2_HOST" "bash /tmp/remote-deploy.sh ${GITHUB_SHA::12}"
+
+      - name: Vérifier depuis Internet
+        env:
+          EC2_HOST: ${{ vars.EC2_HOST }}
+        run: |
+          curl -fsS --retry 5 --retry-delay 3 --retry-all-errors -o /dev/null "http://$EC2_HOST/r/registry.json"
+          echo "✔ en ligne : http://$EC2_HOST"
+
+      - name: Nettoyer la clé
+        if: always()
+        run: rm -f ~/.ssh/deploy_key

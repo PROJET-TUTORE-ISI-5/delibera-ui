@@ -1,0 +1,45 @@
+{
+  "name": "registry",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3001",
+    "registry:build": "shadcn build",
+    "build": "next build",
+    "start": "next start -p 3001"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "5.9.2",
+    "class-variance-authority": "0.7.1",
+    "clsx": "2.1.1",
+    "cmdk": "1.1.1",
+    "date-fns": "4.4.0",
+    "embla-carousel-react": "8.6.0",
+    "input-otp": "1.5.0",
+    "lucide-react": "0.544.0",
+    "next": "15.5.28",
+    "radix-ui": "1.8.1",
+    "react": "19.2.9",
+    "react-day-picker": "9.14.0",
+    "react-dom": "19.2.9",
+    "react-easy-crop": "6.2.4",
+    "react-hook-form": "7.91.0",
+    "react-resizable-panels": "3.0.6",
+    "recharts": "3.10.1",
+    "sonner": "2.0.8",
+    "tailwind-merge": "3.3.1",
+    "vaul": "1.1.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "4.3.3",
+    "@types/node": "22.18.0",
+    "@types/react": "19.2.2",
+    "@types/react-dom": "19.2.2",
+    "shadcn": "4.23.0",
+    "tailwindcss": "4.3.3",
+    "typescript": "5.9.3",
+    "esbuild": "0.28.2",
+    "@tailwindcss/cli": "4.3.3"
+  }
+}
