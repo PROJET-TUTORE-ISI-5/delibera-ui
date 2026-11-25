@@ -60,7 +60,8 @@ jobs:
           done
           curl -fs http://127.0.0.1:3001/r/registry.json | node -e 'const r = JSON.parse(require("fs").readFileSync(0, "utf8")); console.log(`registry : ${r.items.length} éléments`); if (r.items.length < 80) process.exit(1)'
           curl -fs -o /dev/null http://127.0.0.1:3001/r/button.json
-          curl -fs http://127.0.0.1:3001/ | grep -q "Délibéra"
+          curl -fs http://127.0.0.1:3001/docs | grep -q "Délibéra"
+          test "$(curl -s -o /dev/null -w "%{http_code}" http://127.0.0.1:3001/)" = 307   # / renvoie vers /docs
         # en cas d'échec : cat /tmp/server.log
 
       - name: Journal du serveur
@@ -81,7 +82,7 @@ jobs:
     timeout-minutes: 10
     environment:
       name: production
-      url: http://${{ vars.EC2_HOST }}
+      url: http://${{ vars.EC2_HOST }}/docs
     concurrency:
       group: deploy-production
       cancel-in-progress: false
@@ -119,7 +120,8 @@ jobs:
           EC2_HOST: ${{ vars.EC2_HOST }}
         run: |
           curl -fsS --retry 5 --retry-delay 3 --retry-all-errors -o /dev/null "http://$EC2_HOST/r/registry.json"
-          echo "✔ en ligne : http://$EC2_HOST"
+          curl -fsS -o /dev/null "http://$EC2_HOST/docs"
+          echo "✔ en ligne : http://$EC2_HOST/docs"
 
       - name: Nettoyer la clé
         if: always()

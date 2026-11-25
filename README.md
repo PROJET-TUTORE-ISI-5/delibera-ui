@@ -7,7 +7,7 @@ delibera-ui/
 ├─ tokens/tokens.json              ← la source des couleurs, ombres, espacements, arrondis
 ├─ scripts/build-theme.mjs         ← tokens.json → thème CSS + item "theme" de la registry
 ├─ scripts/sync-registry.mjs       ← components/ui/*.tsx → registry.json
-├─ apps/registry/                  ← site Next.js qui sert la registry (/r/*.json) et une page de démo
+├─ apps/registry/                  ← site Next.js qui sert la registry (/r/*.json) et la documentation (/docs)
 │  ├─ registry.json                ← la liste des composants publiés
 │  ├─ components/ui/*.tsx          ← le code des 80 composants
 │  ├─ app/_demos/                  ← la page de démonstration (maquettes et exemples)
@@ -31,7 +31,7 @@ delibera-ui/
 | Retours | `alert`, `toast`, `progress`, `skeleton`, `empty-state` |
 | Superpositions | `dialog`, `alert-dialog`, `sheet`, `drawer`, `dropdown-menu`, `popover`, `hover-card`, `tooltip`, `command` |
 
-Ils appliquent la charte du cahier de conception (§6.3) hors couleurs : boutons 36 px / coins 6 px, cases et radios 18 px, recherche intégrée dès 10 options (`combobox`), tableaux à lignes alternées, en-têtes fixes, tri, filtre et pagination par 50 (`data-grid`), pastilles d'état en majuscules (les 6 états `EtatDecision`), confirmation avant toute action danger (`confirm-button`). La page d'accueil reconstruit les maquettes 1 et 2 (§6.4).
+Ils appliquent la charte du cahier de conception (§6.3) hors couleurs : boutons 36 px / coins 6 px, cases et radios 18 px, recherche intégrée dès 10 options (`combobox`), tableaux à lignes alternées, en-têtes fixes, tri, filtre et pagination par 50 (`data-grid`), pastilles d'état en majuscules (les 6 états `EtatDecision`), confirmation avant toute action danger (`confirm-button`). La documentation (`/docs`) reconstruit les maquettes 1 et 2 (§6.4).
 
 Les libellés suivent le vocabulaire du cahier v1.2 : **seuil** (45), **marge** fixée par le président, **seuil limite** = seuil − marge (42), dossier **dans la marge** proposé À DÉLIBÉRER, **EC non validés**, **options de relèvement** (A6), **UE prioritaires** pour le rattrapage (A7), **UE exigées** d'une décision SOUS CONDITION et **motif** obligatoire. Filtres par filière, état et matricule ; fil d'Ariane école › année › délibération.
 
@@ -49,7 +49,7 @@ pnpm registry:build      # génère le thème puis apps/registry/public/r/*.json
 pnpm dev                 # http://localhost:3001
 ```
 
-La page d'accueil montre les 80 composants, les deux maquettes du cahier reconstruites (tableau de bord et dossier étudiant, cliquer sur « Statuer ») et une bascule clair/sombre ; `http://localhost:3001/r/button.json` est ce que la CLI télécharge.
+La documentation (`http://localhost:3001/docs`) montre les 80 composants, les deux maquettes du cahier reconstruites (tableau de bord et dossier étudiant, cliquer sur « Statuer ») et une bascule clair/sombre ; `http://localhost:3001/r/button.json` est ce que la CLI télécharge.
 
 ## 2. Modifier le design system
 
@@ -101,7 +101,7 @@ Puis pousse sur `main` : le pipeline `CI/CD` s'exécute.
 | Build et tests | push et pull request | `pnpm install`, contrôle de la CLI, `pnpm build` (registry + site + types), `pnpm release`, démarrage du serveur et test de `/r/registry.json` (80 éléments) |
 | Déploiement sur EC2 | push sur `main` (ou lancement manuel) | envoie `delibera-ui.tgz` en SSH, l'installe dans `/opt/delibera-ui/releases/<commit>`, redémarre le service, vérifie qu'il répond, sinon **revient à la version précédente** ; garde les 5 dernières versions |
 
-Site : `http://<ip>` · registry : `http://<ip>/r/registry.json`.
+Documentation : `http://<ip>/docs` (la racine `http://<ip>` y renvoie) · registry : `http://<ip>/r/registry.json`.
 
 ### 3.3 Coûts et sécurité
 
