@@ -20,7 +20,7 @@ function SearchHighlight({ text, query, className }: { text: string; query: stri
     }
     if (j > i) parts.push(text.slice(i, j));
     parts.push(
-      <mark key={k++} data-slot="search-highlight" className={cn("rounded-[3px] bg-[#fde68a] px-0.5 text-inherit dark:bg-[#facc15]/30", className)}>
+      <mark key={k++} data-slot="search-highlight" className={cn("rounded-[3px] bg-state-highlight px-0.5 text-inherit", className)}>
         {text.slice(j, j + q.length)}
       </mark>,
     );
