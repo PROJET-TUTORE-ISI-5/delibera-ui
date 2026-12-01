@@ -7,3 +7,4 @@ apps/registry/public/r
 .env*
 release
 delibera-ui.tgz
+new.patch
