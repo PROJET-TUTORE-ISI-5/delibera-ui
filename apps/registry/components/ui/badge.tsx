@@ -72,7 +72,7 @@ const DECISION_STATES = {
   SOUS_CONDITION: { label: "Sous condition", variant: "orange" },
   A_DELIBERER: { label: "À délibérer", variant: "orange" },
   AJOURNE: { label: "Ajourné", variant: "red" },
-  BLOQUE_POUR_DETTE: { label: "Bloqué pour dette", variant: "red" },
+  BLOQUE_POUR_DETTE: { label: "Bloqué pour dette", variant: "violet" }, // distinct d'Ajourné : dette d'une année antérieure
 } as const satisfies Record<string, { label: string; variant: ColorVariant }>;
 
 type EtatDecision = keyof typeof DECISION_STATES;
