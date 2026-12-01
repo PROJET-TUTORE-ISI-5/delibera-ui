@@ -13,12 +13,13 @@ const Progress = withRef(function Progress({
   value,
   tone = "brand",
   ...props
-}: React.ComponentProps<typeof ProgressPrimitive.Root> & { tone?: "brand" | "success" | "warning" | "danger" }) {
+}: React.ComponentProps<typeof ProgressPrimitive.Root> & { tone?: "brand" | "success" | "warning" | "danger" | "violet" }) {
   const bar = {
     brand: "bg-brand-blue",
     success: "bg-status-success",
     warning: "bg-status-warning",
     danger: "bg-status-danger",
+    violet: "bg-badge-violet", // même couleur que la pastille Bloqué pour dette
   }[tone];
   return (
     <ProgressPrimitive.Root
