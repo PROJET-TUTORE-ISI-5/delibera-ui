@@ -46,7 +46,7 @@ function DatePicker({
           )}
         >
           <CalendarIcon className="size-4 text-fg-tertiary" />
-          <span className={cn(!date && "text-[#a1a1a9]")}>{date ? fmt(date) : placeholder}</span>
+          <span className={cn(!date && "text-fg-tertiary")}>{date ? fmt(date) : placeholder}</span>
         </button>
       </PopoverTrigger>
       <PopoverContent className="w-auto p-0" align="start">
