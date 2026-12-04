@@ -60,7 +60,7 @@ function MultiSelect({
             className,
           )}
         >
-          {selected.length === 0 ? <span className="px-1 text-[#a1a1a9]">{placeholder}</span> : null}
+          {selected.length === 0 ? <span className="px-1 text-fg-tertiary">{placeholder}</span> : null}
           {selected.slice(0, maxVisible).map((o) => (
             <span key={o.value} className="inline-flex h-6 items-center gap-1 rounded-md border border-black/10 bg-bg-inset pr-1 pl-2 text-xs font-medium text-fg-secondary dark:border-white/10 dark:bg-white/8">
               {o.label}
