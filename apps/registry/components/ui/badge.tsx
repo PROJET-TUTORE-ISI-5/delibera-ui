@@ -1,4 +1,5 @@
 import * as React from "react";
+import { useTextesUi } from "@/lib/textes-ui";
 import { cva, type VariantProps } from "class-variance-authority";
 
 import { cn } from "@/lib/utils";
@@ -84,7 +85,9 @@ const DecisionBadge = withRef(function DecisionBadge({
   children,
   ...props
 }: Omit<BadgeProps, "variant" | "layout" | "shape"> & { etat: EtatDecision }) {
-  const { label, variant } = DECISION_STATES[etat];
+  const { t } = useTextesUi();
+  const { variant } = DECISION_STATES[etat];
+  const label = t(`decisions.${etat}`);
   return (
     <Badge
       variant={variant}

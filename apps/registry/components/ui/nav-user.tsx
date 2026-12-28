@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import { useTextesUi } from "@/lib/textes-ui";
 import { ChevronsUpDownIcon, LogOutIcon, MoonIcon, UserIcon } from "lucide-react";
 
 import { cn } from "@/lib/utils";
@@ -33,6 +34,7 @@ function NavUser({
   inverse?: boolean;
   className?: string;
 }) {
+  const { t } = useTextesUi();
   return (
     <DropdownMenu>
       <DropdownMenuTrigger
@@ -59,12 +61,12 @@ function NavUser({
           <p className="text-xs text-fg-tertiary">{email ?? role}</p>
         </DropdownMenuLabel>
         <DropdownMenuSeparator />
-        {onProfile ? <DropdownMenuItem onSelect={onProfile}><UserIcon />Mon profil</DropdownMenuItem> : null}
-        {onToggleTheme ? <DropdownMenuItem onSelect={onToggleTheme}><MoonIcon />Changer de thème</DropdownMenuItem> : null}
+        {onProfile ? <DropdownMenuItem onSelect={onProfile}><UserIcon />{t("monProfil")}</DropdownMenuItem> : null}
+        {onToggleTheme ? <DropdownMenuItem onSelect={onToggleTheme}><MoonIcon />{t("changerTheme")}</DropdownMenuItem> : null}
         {onLogout ? (
           <>
             <DropdownMenuSeparator />
-            <DropdownMenuItem destructive onSelect={onLogout}><LogOutIcon />Se déconnecter</DropdownMenuItem>
+            <DropdownMenuItem destructive onSelect={onLogout}><LogOutIcon />{t("seDeconnecter")}</DropdownMenuItem>
           </>
         ) : null}
       </DropdownMenuContent>

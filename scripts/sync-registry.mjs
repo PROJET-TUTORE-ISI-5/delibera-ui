@@ -1,8 +1,8 @@
 // Régénère apps/registry/registry.json à partir de apps/registry/components/ui/*.tsx :
 //  - description = premier commentaire /** … */ du fichier
 //  - dependencies = paquets npm importés
-//  - registryDependencies = autres composants (@/components/ui/x) et lib/with-ref importés
-// Les items "theme", "utils" et "with-ref" sont conservés ; les dépendances sont figées à leur version majeure. Lancé par `pnpm registry:build`.
+//  - registryDependencies = autres composants (@/components/ui/x), lib/with-ref et lib/textes-ui importés
+// Les items "theme", "utils", "with-ref" et "textes-ui" sont conservés ; les dépendances sont figées à leur version majeure. Lancé par `pnpm registry:build`.
 import fs from "node:fs";
 import path from "node:path";
 
@@ -16,7 +16,7 @@ const pkg = JSON.parse(fs.readFileSync(path.join(app, "package.json"), "utf8"));
 const versions = { ...pkg.devDependencies, ...pkg.dependencies };
 const pin = (dep) => (versions[dep] ? `${dep}@^${versions[dep].replace(/^[~^]/, "")}` : dep);
 
-const keep = reg.items.filter((i) => ["theme", "utils", "with-ref"].includes(i.name));
+const keep = reg.items.filter((i) => ["theme", "utils", "with-ref", "textes-ui"].includes(i.name));
 if (!keep.find((i) => i.name === "with-ref")) {
   keep.push({
     name: "with-ref",
@@ -24,6 +24,16 @@ if (!keep.find((i) => i.name === "with-ref")) {
     title: "withRef()",
     description: "Compatibilité React 18 : transmet la ref aux composants écrits « ref en prop ».",
     files: [{ path: "lib/with-ref.ts", type: "registry:lib" }],
+  });
+}
+
+if (!keep.find((i) => i.name === "textes-ui")) {
+  keep.push({
+    name: "textes-ui",
+    type: "registry:lib",
+    title: "Textes des composants",
+    description: "Textes des composants en français et en anglais : <TextesUiProvider langue> ou `traduire` pour brancher sa bibliothèque.",
+    files: [{ path: "lib/textes-ui.tsx", type: "registry:lib" }],
   });
 }
 
@@ -42,6 +52,7 @@ const items = fs
       ...new Set([
         ...imports.filter((i) => i.startsWith("@/components/ui/")).map((i) => `@delibera/${i.split("/").pop()}`),
         ...(imports.includes("@/lib/with-ref") ? ["@delibera/with-ref"] : []),
+        ...(imports.includes("@/lib/textes-ui") ? ["@delibera/textes-ui"] : []),
       ]),
     ].sort();
     const item = { name, type: "registry:ui", title: title(name), description: doc, dependencies: deps.map(pin) };
