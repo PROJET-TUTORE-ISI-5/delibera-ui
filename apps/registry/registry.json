@@ -271,6 +271,18 @@
       ]
     },
     {
+      "name": "textes-ui",
+      "type": "registry:lib",
+      "title": "Textes des composants",
+      "description": "Textes des composants en français et en anglais : <TextesUiProvider langue> ou `traduire` pour brancher sa bibliothèque.",
+      "files": [
+        {
+          "path": "lib/textes-ui.tsx",
+          "type": "registry:lib"
+        }
+      ]
+    },
+    {
       "name": "accordion",
       "type": "registry:ui",
       "title": "Accordion",
@@ -388,6 +400,7 @@
         "class-variance-authority@^0.7.1"
       ],
       "registryDependencies": [
+        "@delibera/textes-ui",
         "@delibera/with-ref"
       ],
       "files": [
@@ -441,6 +454,7 @@
         "radix-ui@^1.8.1"
       ],
       "registryDependencies": [
+        "@delibera/textes-ui",
         "@delibera/with-ref"
       ],
       "files": [
@@ -473,13 +487,14 @@
       "name": "calendar",
       "type": "registry:ui",
       "title": "Calendar",
-      "description": "Calendrier (react-day-picker), en français, semaine commençant le lundi.",
+      "description": "Calendrier (react-day-picker), dans la langue de l’interface, semaine commençant le lundi.",
       "dependencies": [
         "lucide-react@^0.544.0",
         "react-day-picker@^9.14.0"
       ],
       "registryDependencies": [
-        "@delibera/button"
+        "@delibera/button",
+        "@delibera/textes-ui"
       ],
       "files": [
         {
@@ -534,6 +549,9 @@
       "dependencies": [
         "recharts@^3.10.1"
       ],
+      "registryDependencies": [
+        "@delibera/textes-ui"
+      ],
       "files": [
         {
           "path": "components/ui/chart.tsx",
@@ -550,7 +568,8 @@
         "lucide-react@^0.544.0"
       ],
       "registryDependencies": [
-        "@delibera/checkbox"
+        "@delibera/checkbox",
+        "@delibera/textes-ui"
       ],
       "files": [
         {
@@ -588,6 +607,7 @@
         "lucide-react@^0.544.0"
       ],
       "registryDependencies": [
+        "@delibera/textes-ui",
         "@delibera/with-ref"
       ],
       "files": [
@@ -625,7 +645,8 @@
       ],
       "registryDependencies": [
         "@delibera/command",
-        "@delibera/popover"
+        "@delibera/popover",
+        "@delibera/textes-ui"
       ],
       "files": [
         {
@@ -645,6 +666,7 @@
       ],
       "registryDependencies": [
         "@delibera/dialog",
+        "@delibera/textes-ui",
         "@delibera/with-ref"
       ],
       "files": [
@@ -663,6 +685,7 @@
       "registryDependencies": [
         "@delibera/alert-dialog",
         "@delibera/button",
+        "@delibera/textes-ui",
         "@delibera/with-ref"
       ],
       "files": [
@@ -682,6 +705,7 @@
       ],
       "registryDependencies": [
         "@delibera/button",
+        "@delibera/textes-ui",
         "@delibera/with-ref"
       ],
       "files": [
@@ -714,6 +738,7 @@
       "description": "Position des crédits par rapport aux seuils (maquette 2) : barre de crédits acquis sur le total, repères « seuil limite » (seuil − marge) et « seuil ».",
       "dependencies": [],
       "registryDependencies": [
+        "@delibera/textes-ui",
         "@delibera/with-ref"
       ],
       "files": [
@@ -756,7 +781,8 @@
         "@delibera/input",
         "@delibera/pagination",
         "@delibera/popover",
-        "@delibera/table"
+        "@delibera/table",
+        "@delibera/textes-ui"
       ],
       "files": [
         {
@@ -794,7 +820,8 @@
       ],
       "registryDependencies": [
         "@delibera/calendar",
-        "@delibera/popover"
+        "@delibera/popover",
+        "@delibera/textes-ui"
       ],
       "files": [
         {
@@ -831,6 +858,7 @@
         "radix-ui@^1.8.1"
       ],
       "registryDependencies": [
+        "@delibera/textes-ui",
         "@delibera/with-ref"
       ],
       "files": [
@@ -918,6 +946,9 @@
       "dependencies": [
         "lucide-react@^0.544.0"
       ],
+      "registryDependencies": [
+        "@delibera/textes-ui"
+      ],
       "files": [
         {
           "path": "components/ui/file-field.tsx",
@@ -936,6 +967,7 @@
       "registryDependencies": [
         "@delibera/chip",
         "@delibera/input",
+        "@delibera/textes-ui",
         "@delibera/with-ref"
       ],
       "files": [
@@ -1127,7 +1159,8 @@
       ],
       "registryDependencies": [
         "@delibera/command",
-        "@delibera/popover"
+        "@delibera/popover",
+        "@delibera/textes-ui"
       ],
       "files": [
         {
@@ -1164,7 +1197,8 @@
       ],
       "registryDependencies": [
         "@delibera/avatar",
-        "@delibera/dropdown-menu"
+        "@delibera/dropdown-menu",
+        "@delibera/textes-ui"
       ],
       "files": [
         {
@@ -1218,6 +1252,7 @@
       ],
       "registryDependencies": [
         "@delibera/button",
+        "@delibera/textes-ui",
         "@delibera/with-ref"
       ],
       "files": [
@@ -1428,6 +1463,7 @@
         "radix-ui@^1.8.1"
       ],
       "registryDependencies": [
+        "@delibera/textes-ui",
         "@delibera/with-ref"
       ],
       "files": [

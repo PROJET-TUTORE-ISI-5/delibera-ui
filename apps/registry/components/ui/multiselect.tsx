@@ -1,6 +1,7 @@
 "use client";
 
 import * as React from "react";
+import { useTextesUi } from "@/lib/textes-ui";
 import { CheckIcon, ChevronsUpDownIcon, XIcon } from "lucide-react";
 
 import { cn } from "@/lib/utils";
@@ -15,9 +16,9 @@ function MultiSelect({
   value,
   defaultValue = [],
   onValueChange,
-  placeholder = "Choisir…",
-  searchPlaceholder = "Rechercher…",
-  emptyText = "Aucun résultat.",
+  placeholder,
+  searchPlaceholder,
+  emptyText,
   maxVisible = 3,
   disabled,
   className,
@@ -35,6 +36,10 @@ function MultiSelect({
   className?: string;
   id?: string;
 }) {
+  const { t } = useTextesUi();
+  placeholder ??= t("choisir");
+  searchPlaceholder ??= t("rechercher");
+  emptyText ??= t("aucunResultat");
   const [open, setOpen] = React.useState(false);
   const [inner, setInner] = React.useState<string[]>(defaultValue);
   const current = value ?? inner;

@@ -37,6 +37,8 @@ Les libellés suivent le vocabulaire du cahier v1.2 : **seuil** (45), **marge** 
 
 **Compatibilité : React 18 (version du cahier) et React 19**, Tailwind v4, alias `@/*`. Le petit utilitaire `lib/with-ref.ts` (installé automatiquement) transmet les `ref` en React 18. Les dépendances npm (Radix, cmdk, recharts, react-day-picker, vaul, embla, react-hook-form…) sont installées par la CLI, à leur version majeure testée.
 
+**Langue des textes intégrés** (pagination, tableau, champ de fichier, pastilles de décision, menus…) : français par défaut, anglais fourni. Place `<TextesUiProvider langue="en">` (`lib/textes-ui.tsx`, installé automatiquement) autour de l'application, ou branche ta bibliothèque de traduction avec `<TextesUiProvider traduire={(cle, valeurs) => t(`ui.${cle}`, valeurs)}>` (renvoyer `undefined` garde le texte fourni). Les props de texte d'un composant (`placeholder`, `emptyText`, `confirmLabel`…) priment toujours.
+
 Pour les toasts, place `<Toaster />` une fois dans ton layout puis appelle `toast.success("Notes enregistrées")`.
 
 ## 1. En local
